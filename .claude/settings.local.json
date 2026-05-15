@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node node_modules/vite/dist/node/cli.js --port 5173)",
+      "Bash(node node_modules/vite/dist/node/cli.js --port 5173 --open)",
+      "Bash(start \"\" \"http://localhost:5175\")",
+      "Bash(taskkill /F /IM node.exe)",
+      "Bash(node src/index.js)",
+      "Bash(node node_modules/vite/dist/node/cli.js --port 5175)",
+      "Bash(netstat -ano)",
+      "Bash(awk '{print $5}')",
+      "Bash(taskkill /F /PID 21556 /PID 7800)",
+      "Bash(cmd /c \"netstat -ano | findstr :3001\")",
+      "Bash(npm install:*)"
+    ]
+  }
+}

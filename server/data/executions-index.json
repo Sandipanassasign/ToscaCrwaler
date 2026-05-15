@@ -1,0 +1,282 @@
+[
+  {
+    "id": "f29dcdb5-d10d-4a80-a196-c9ef47e180dd",
+    "suiteName": "Suite: Dashboard & Home & Search & Filters + 1 more",
+    "startTime": 1778600084614,
+    "endTime": 1778600269182,
+    "duration": 184568,
+    "status": "completed_with_failures",
+    "results": {
+      "total": 17,
+      "passed": 13,
+      "failed": 4,
+      "skipped": 0,
+      "flaky": 2,
+      "duration": 178876.78499999997,
+      "suites": [
+        {
+          "title": "generated.spec.js",
+          "tests": []
+        }
+      ]
+    },
+    "allureAvailable": false,
+    "execDir": "C:\\Users\\530653\\OneDrive - Cognizant\\Documents\\Sunil-Agent Solutions-May\\Crawling Agent\\reverse-engineering-agent\\server\\temp\\executions\\f29dcdb5-d10d-4a80-a196-c9ef47e180dd",
+    "allureReportDir": "C:\\Users\\530653\\OneDrive - Cognizant\\Documents\\Sunil-Agent Solutions-May\\Crawling Agent\\reverse-engineering-agent\\server\\temp\\executions\\f29dcdb5-d10d-4a80-a196-c9ef47e180dd\\allure-report",
+    "pwReportDir": "C:\\Users\\530653\\OneDrive - Cognizant\\Documents\\Sunil-Agent Solutions-May\\Crawling Agent\\reverse-engineering-agent\\server\\temp\\executions\\f29dcdb5-d10d-4a80-a196-c9ef47e180dd\\playwright-report",
+    "reportUrl": "/api/playwright/pw-report/f29dcdb5-d10d-4a80-a196-c9ef47e180dd/index.html",
+    "usedFramework": false
+  },
+  {
+    "id": "77aaf4ad-7b82-4cea-adac-5f824b7533e2",
+    "suiteName": "Suite: Forms & Data Entry",
+    "startTime": 1778521343901,
+    "endTime": 1778521739318,
+    "duration": 395417,
+    "status": "completed_with_failures",
+    "results": {
+      "total": 13,
+      "passed": 10,
+      "failed": 3,
+      "skipped": 0,
+      "flaky": 7,
+      "duration": 385905.08800000005,
+      "suites": [
+        {
+          "title": "generated.spec.js",
+          "tests": []
+        }
+      ]
+    },
+    "allureAvailable": false,
+    "execDir": "C:\\Users\\530653\\OneDrive - Cognizant\\Documents\\Sunil-Agent Solutions-May\\Crawling Agent\\reverse-engineering-agent\\server\\temp\\executions\\77aaf4ad-7b82-4cea-adac-5f824b7533e2",
+    "allureReportDir": "C:\\Users\\530653\\OneDrive - Cognizant\\Documents\\Sunil-Agent Solutions-May\\Crawling Agent\\reverse-engineering-agent\\server\\temp\\executions\\77aaf4ad-7b82-4cea-adac-5f824b7533e2\\allure-report",
+    "pwReportDir": "C:\\Users\\530653\\OneDrive - Cognizant\\Documents\\Sunil-Agent Solutions-May\\Crawling Agent\\reverse-engineering-agent\\server\\temp\\executions\\77aaf4ad-7b82-4cea-adac-5f824b7533e2\\playwright-report",
+    "reportUrl": "/api/playwright/pw-report/77aaf4ad-7b82-4cea-adac-5f824b7533e2/index.html",
+    "usedFramework": false
+  },
+  {
+    "id": "422b8724-ad6d-467d-9a80-53a9f9753043",
+    "suiteName": "Suite: Authentication & Login — Part 1",
+    "startTime": 1778510679966,
+    "endTime": 1778511221984,
+    "duration": 542018,
+    "status": "completed_with_failures",
+    "results": {
+      "total": 21,
+      "passed": 14,
+      "failed": 7,
+      "skipped": 0,
+      "flaky": 4,
+      "duration": 532854.9280000001,
+      "suites": [
+        {
+          "title": "generated.spec.js",
+          "tests": []
+        }
+      ]
+    },
+    "allureAvailable": false,
+    "execDir": "C:\\Users\\530653\\OneDrive - Cognizant\\Documents\\Sunil-Agent Solutions-May\\Crawling Agent\\reverse-engineering-agent\\server\\temp\\executions\\422b8724-ad6d-467d-9a80-53a9f9753043",
+    "allureReportDir": "C:\\Users\\530653\\OneDrive - Cognizant\\Documents\\Sunil-Agent Solutions-May\\Crawling Agent\\reverse-engineering-agent\\server\\temp\\executions\\422b8724-ad6d-467d-9a80-53a9f9753043\\allure-report",
+    "pwReportDir": "C:\\Users\\530653\\OneDrive - Cognizant\\Documents\\Sunil-Agent Solutions-May\\Crawling Agent\\reverse-engineering-agent\\server\\temp\\executions\\422b8724-ad6d-467d-9a80-53a9f9753043\\playwright-report",
+    "reportUrl": "/api/playwright/pw-report/422b8724-ad6d-467d-9a80-53a9f9753043/index.html",
+    "usedFramework": false
+  },
+  {
+    "id": "d40c710c-fcca-40d1-92a5-ec53fa387f17",
+    "suiteName": "Suite: Authentication & Login — Part 1",
+    "startTime": 1778465647135,
+    "endTime": 1778465891700,
+    "duration": 244565,
+    "status": "passed",
+    "results": {
+      "total": 23,
+      "passed": 23,
+      "failed": 0,
+      "skipped": 0,
+      "flaky": 2,
+      "duration": 239510.48400000003,
+      "suites": [
+        {
+          "title": "generated.spec.js",
+          "tests": []
+        }
+      ]
+    },
+    "allureAvailable": false,
+    "execDir": "C:\\Users\\530653\\OneDrive - Cognizant\\Documents\\Sunil-Agent Solutions-May\\Crawling Agent\\reverse-engineering-agent\\server\\temp\\executions\\d40c710c-fcca-40d1-92a5-ec53fa387f17",
+    "allureReportDir": "C:\\Users\\530653\\OneDrive - Cognizant\\Documents\\Sunil-Agent Solutions-May\\Crawling Agent\\reverse-engineering-agent\\server\\temp\\executions\\d40c710c-fcca-40d1-92a5-ec53fa387f17\\allure-report",
+    "pwReportDir": "C:\\Users\\530653\\OneDrive - Cognizant\\Documents\\Sunil-Agent Solutions-May\\Crawling Agent\\reverse-engineering-agent\\server\\temp\\executions\\d40c710c-fcca-40d1-92a5-ec53fa387f17\\playwright-report",
+    "reportUrl": "/api/playwright/pw-report/d40c710c-fcca-40d1-92a5-ec53fa387f17/index.html",
+    "usedFramework": false
+  },
+  {
+    "id": "e777ab81-2666-4797-9229-676dcd043526",
+    "suiteName": "Suite: Forms & Data Entry",
+    "startTime": 1778461341240,
+    "endTime": 1778461566111,
+    "duration": 224871,
+    "status": "passed",
+    "results": {
+      "total": 17,
+      "passed": 17,
+      "failed": 0,
+      "skipped": 0,
+      "flaky": 4,
+      "duration": 220989.849,
+      "suites": [
+        {
+          "title": "generated.spec.js",
+          "tests": []
+        }
+      ]
+    },
+    "allureAvailable": false,
+    "execDir": "C:\\Users\\530653\\OneDrive - Cognizant\\Documents\\Sunil-Agent Solutions-May\\Crawling Agent\\reverse-engineering-agent\\server\\temp\\executions\\e777ab81-2666-4797-9229-676dcd043526",
+    "allureReportDir": "C:\\Users\\530653\\OneDrive - Cognizant\\Documents\\Sunil-Agent Solutions-May\\Crawling Agent\\reverse-engineering-agent\\server\\temp\\executions\\e777ab81-2666-4797-9229-676dcd043526\\allure-report",
+    "pwReportDir": "C:\\Users\\530653\\OneDrive - Cognizant\\Documents\\Sunil-Agent Solutions-May\\Crawling Agent\\reverse-engineering-agent\\server\\temp\\executions\\e777ab81-2666-4797-9229-676dcd043526\\playwright-report",
+    "reportUrl": "/api/playwright/pw-report/e777ab81-2666-4797-9229-676dcd043526/index.html",
+    "usedFramework": false
+  },
+  {
+    "id": "6e6b0780-d6b9-4e13-bbb1-9fba5b1de459",
+    "suiteName": "Suite: Dashboard & Home & User Management + 1 more",
+    "startTime": 1778460876929,
+    "endTime": 1778461149416,
+    "duration": 272487,
+    "status": "completed_with_failures",
+    "results": {
+      "total": 21,
+      "passed": 17,
+      "failed": 4,
+      "skipped": 0,
+      "flaky": 1,
+      "duration": 268259.91,
+      "suites": [
+        {
+          "title": "generated.spec.js",
+          "tests": []
+        }
+      ]
+    },
+    "allureAvailable": false,
+    "execDir": "C:\\Users\\530653\\OneDrive - Cognizant\\Documents\\Sunil-Agent Solutions-May\\Crawling Agent\\reverse-engineering-agent\\server\\temp\\executions\\6e6b0780-d6b9-4e13-bbb1-9fba5b1de459",
+    "allureReportDir": "C:\\Users\\530653\\OneDrive - Cognizant\\Documents\\Sunil-Agent Solutions-May\\Crawling Agent\\reverse-engineering-agent\\server\\temp\\executions\\6e6b0780-d6b9-4e13-bbb1-9fba5b1de459\\allure-report",
+    "pwReportDir": "C:\\Users\\530653\\OneDrive - Cognizant\\Documents\\Sunil-Agent Solutions-May\\Crawling Agent\\reverse-engineering-agent\\server\\temp\\executions\\6e6b0780-d6b9-4e13-bbb1-9fba5b1de459\\playwright-report",
+    "reportUrl": "/api/playwright/pw-report/6e6b0780-d6b9-4e13-bbb1-9fba5b1de459/index.html",
+    "usedFramework": false
+  },
+  {
+    "id": "93bb70ea-28b3-4bdb-9709-88401ed57528",
+    "suiteName": "Suite: Navigation & Routing & General Functional Tests",
+    "startTime": 1778387567193,
+    "endTime": 1778387740122,
+    "duration": 172929,
+    "status": "completed_with_failures",
+    "results": {
+      "total": 8,
+      "passed": 6,
+      "failed": 2,
+      "skipped": 0,
+      "flaky": 3,
+      "duration": 169214.172,
+      "suites": [
+        {
+          "title": "generated.spec.js",
+          "tests": []
+        }
+      ]
+    },
+    "allureAvailable": false,
+    "execDir": "C:\\Users\\530653\\OneDrive - Cognizant\\Documents\\Sunil-Agent Solutions-May\\Crawling Agent\\reverse-engineering-agent\\server\\temp\\executions\\93bb70ea-28b3-4bdb-9709-88401ed57528",
+    "allureReportDir": "C:\\Users\\530653\\OneDrive - Cognizant\\Documents\\Sunil-Agent Solutions-May\\Crawling Agent\\reverse-engineering-agent\\server\\temp\\executions\\93bb70ea-28b3-4bdb-9709-88401ed57528\\allure-report",
+    "pwReportDir": "C:\\Users\\530653\\OneDrive - Cognizant\\Documents\\Sunil-Agent Solutions-May\\Crawling Agent\\reverse-engineering-agent\\server\\temp\\executions\\93bb70ea-28b3-4bdb-9709-88401ed57528\\playwright-report",
+    "reportUrl": "/api/playwright/pw-report/93bb70ea-28b3-4bdb-9709-88401ed57528/index.html",
+    "usedFramework": false
+  },
+  {
+    "id": "785b8344-c4b3-40aa-b43f-d114e4fef26c",
+    "suiteName": "Suite: Authentication & Login — Part 2",
+    "startTime": 1778384706206,
+    "endTime": 1778384838293,
+    "duration": 132087,
+    "status": "passed",
+    "results": {
+      "total": 23,
+      "passed": 23,
+      "failed": 0,
+      "skipped": 0,
+      "flaky": 0,
+      "duration": 126931.144,
+      "suites": [
+        {
+          "title": "generated.spec.js",
+          "tests": []
+        }
+      ]
+    },
+    "allureAvailable": false,
+    "execDir": "C:\\Users\\530653\\OneDrive - Cognizant\\Documents\\Sunil-Agent Solutions-May\\Crawling Agent\\reverse-engineering-agent\\server\\temp\\executions\\785b8344-c4b3-40aa-b43f-d114e4fef26c",
+    "allureReportDir": "C:\\Users\\530653\\OneDrive - Cognizant\\Documents\\Sunil-Agent Solutions-May\\Crawling Agent\\reverse-engineering-agent\\server\\temp\\executions\\785b8344-c4b3-40aa-b43f-d114e4fef26c\\allure-report",
+    "pwReportDir": "C:\\Users\\530653\\OneDrive - Cognizant\\Documents\\Sunil-Agent Solutions-May\\Crawling Agent\\reverse-engineering-agent\\server\\temp\\executions\\785b8344-c4b3-40aa-b43f-d114e4fef26c\\playwright-report",
+    "reportUrl": "/api/playwright/pw-report/785b8344-c4b3-40aa-b43f-d114e4fef26c/index.html",
+    "usedFramework": false
+  },
+  {
+    "id": "8b8ae405-5f38-4fd0-9454-995ba34b7ce3",
+    "suiteName": "Suite: Forms & Data Entry",
+    "startTime": 1778383809466,
+    "endTime": 1778384295781,
+    "duration": 486315,
+    "status": "passed",
+    "results": {
+      "total": 20,
+      "passed": 20,
+      "failed": 0,
+      "skipped": 0,
+      "flaky": 1,
+      "duration": 482267.715,
+      "suites": [
+        {
+          "title": "generated.spec.js",
+          "tests": []
+        }
+      ]
+    },
+    "allureAvailable": false,
+    "execDir": "C:\\Users\\530653\\OneDrive - Cognizant\\Documents\\Sunil-Agent Solutions-May\\Crawling Agent\\reverse-engineering-agent\\server\\temp\\executions\\8b8ae405-5f38-4fd0-9454-995ba34b7ce3",
+    "allureReportDir": "C:\\Users\\530653\\OneDrive - Cognizant\\Documents\\Sunil-Agent Solutions-May\\Crawling Agent\\reverse-engineering-agent\\server\\temp\\executions\\8b8ae405-5f38-4fd0-9454-995ba34b7ce3\\allure-report",
+    "pwReportDir": "C:\\Users\\530653\\OneDrive - Cognizant\\Documents\\Sunil-Agent Solutions-May\\Crawling Agent\\reverse-engineering-agent\\server\\temp\\executions\\8b8ae405-5f38-4fd0-9454-995ba34b7ce3\\playwright-report",
+    "reportUrl": "/api/playwright/pw-report/8b8ae405-5f38-4fd0-9454-995ba34b7ce3/index.html",
+    "usedFramework": false
+  },
+  {
+    "id": "b1d8e9ae-9265-45cd-a1a6-949c6034b97e",
+    "suiteName": "Suite: Forms & Data Entry",
+    "startTime": 1778355418538,
+    "endTime": 1778355871709,
+    "duration": 453171,
+    "status": "passed",
+    "results": {
+      "total": 21,
+      "passed": 21,
+      "failed": 0,
+      "skipped": 0,
+      "flaky": 0,
+      "duration": 449032.011,
+      "suites": [
+        {
+          "title": "generated.spec.js",
+          "tests": []
+        }
+      ]
+    },
+    "allureAvailable": false,
+    "execDir": "C:\\Users\\530653\\OneDrive - Cognizant\\Documents\\Sunil-Agent Solutions-May\\Crawling Agent\\reverse-engineering-agent\\server\\temp\\executions\\b1d8e9ae-9265-45cd-a1a6-949c6034b97e",
+    "allureReportDir": "C:\\Users\\530653\\OneDrive - Cognizant\\Documents\\Sunil-Agent Solutions-May\\Crawling Agent\\reverse-engineering-agent\\server\\temp\\executions\\b1d8e9ae-9265-45cd-a1a6-949c6034b97e\\allure-report",
+    "pwReportDir": "C:\\Users\\530653\\OneDrive - Cognizant\\Documents\\Sunil-Agent Solutions-May\\Crawling Agent\\reverse-engineering-agent\\server\\temp\\executions\\b1d8e9ae-9265-45cd-a1a6-949c6034b97e\\playwright-report",
+    "reportUrl": "/api/playwright/pw-report/b1d8e9ae-9265-45cd-a1a6-949c6034b97e/index.html",
+    "usedFramework": false
+  }
+]

@@ -1,0 +1,17 @@
+node_modules/
+dist/
+.env
+.env.local
+*.log
+.DS_Store
+
+# Generated runtime artifacts
+server/temp/
+
+# Test and report artifacts
+allure-results/
+allure-report/
+playwright-report/
+test-artifacts/
+test-results/
+test-results.json
